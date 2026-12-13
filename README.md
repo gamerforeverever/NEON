@@ -43,6 +43,14 @@ Command| Description
 "ports"| Show listening ports
 "neonhelp"| Show available commands
 
+
+🗑Removing
+
+- Run `cd NEON`
+- Run `bash remove.sh`
+
+IMPORTANT THIS ONLY REMOVES THE DESIGN IT KEEPS FISH AS A START JUST WITHOUT NEON
+
 📱 Requirements
 
 - Android
