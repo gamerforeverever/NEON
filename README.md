@@ -21,7 +21,7 @@ Transform your Termux terminal into a clean, futuristic neon experience.
 
 Clone this repository:
 
-`git https://github.com/gamerforeverever/NEON`
+`git clone https://github.com/gamerforeverever/NEON`
 
 
 `cd NEON`
