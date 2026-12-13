@@ -21,14 +21,14 @@ Transform your Termux terminal into a clean, futuristic neon experience.
 
 Clone this repository:
 
-'git https://github.com/gamerforeverever/NEON'
+`git https://github.com/gamerforeverever/NEON`
 
 
-'cd NEON'
+`cd NEON`
 
 2. Run the installer
 
-'bash neon-pro-max-fish-install.sh'
+`bash neon-pro-max-fish-install.sh`
 
 Follow the instructions on screen.
 
